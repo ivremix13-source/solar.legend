@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شمس المستقبل للطاقة الشمسية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="loading-screen" class="loading-screen">
+        <div class="loader-content">
+            <div class="sun-glow"></div>
+            <div class="progress-bar-container">
+                <div class="progress-bar-fill"></div>
+            </div>
+            <p>جاري شحن الطاقة...</p>
+        </div>
+    </div>
+
+    <section id="hero-view" class="hero-view active">
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <h1>مستقبل طاقتك يبدأ من هنا</h1>
+            <p>حلول طاقة شمسية ذكية ومستدامة تنير حياتك وتوفر أموالك بأعلى كفاءة هندسية.</p>
+            <button id="start-btn" class="start-btn">ابدأ الآن</button>
+        </div>
+        <div class="social-icons-bar">
+            <a href="https://facebook.com" target="_blank" class="social-icon fb"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/249900000000" target="_blank" class="social-icon wa"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://tiktok.com" target="_blank" class="social-icon tt"><i class="fab fa-tiktok"></i></a>
+            <a href="tel:+249900000000" class="social-icon ph"><i class="fas fa-phone-alt"></i></a>
+        </div>
+    </section>
+
+    <main id="main-view" class="main-view">
+        <header class="main-header">
+            <nav class="nav-container">
+                <button class="nav-link-btn" data-target="hero">الرئيسية</button>
+                <button class="nav-link-btn" data-target="sections">الأقسام</button>
+                <button class="nav-link-btn" data-target="about">من نحن</button>
+                <button class="nav-link-btn" data-target="support">الدعم الفني</button>
+            </nav>
+        </header>
+
+        <section class="banner-slider">
+            <div class="slider-track">
+                <div class="slide-item"></div>
+            </div>
+        </section>
+
+        <div class="content-wrapper">
+            
+            <section id="sections-tab" class="tab-content-view active">
+                <div id="categories-grid-container" class="categories-grid active">
+                    <div class="section-card-btn" data-section="panels">
+                        <i class="fas fa-solar-panel"></i>
+                        <h3>نظم وألواح الطاقة</h3>
+                        <p>اكتشف أفضل أنواع الألواح الأحادية والمتعددة البلورة.</p>
+                    </div>
+                    <div class="section-card-btn" data-section="inverters">
+                        <i class="fas fa-charging-station"></i>
+                        <h3>الإنفرترات والمحولات</h3>
+                        <p>أنظمة تحويل ذكية هجينة ومنفصلة عن الشبكة.</p>
+                    </div>
+                    <div class="section-card-btn" data-section="batteries">
+                        <i class="fas fa-battery-full"></i>
+                        <h3>بطاريات التخزين</h3>
+                        <p>بطاريات ليثيوم وجل متطورة لعمر افتراضي أطول.</p>
+                    </div>
+                    <div class="section-card-btn" data-section="accessories">
+                        <i class="fas fa-tools"></i>
+                        <h3>الملحقات الفنية</h3>
+                        <p>منظمات شحن، كابلات معزولة، وهياكل تثبيت مجلفنة.</p>
+                    </div>
+                </div>
+
+                <div id="products-display-container" class="products-display">
+                    <h2 id="current-section-title">اسم القسم</h2>
+                    <div id="products-list-grid" class="products-grid"></div>
+                </div>
+            </section>
+
+            <section id="about-tab" class="tab-content-view">
+                <div class="info-card">
+                    <h2>من نحن</h2>
+                    <p>نحن شركة رائدة متخصصة في تقديم أحدث حلول وأنظمة الطاقة الشمسية وملحقاتها. نهدف إلى تزويد عملائنا بطاقة نظيفة، آمنة، ومستدامة تقلل من تكاليف الاستهلاك وتساهم في حماية البيئة عبر طاقم فني وهندسي ذو خبرة عالية جداً في التصميم والتركيب والصيانة الدورية.</p>
+                </div>
+            </section>
+
+            <section id="support-tab" class="tab-content-view">
+                <div class="info-card">
+                    <h2>الدعم الفني والاتصال</h2>
+                    <p>فريق الدعم الفني متواجد دائماً لخدمتكم والإجابة على استفساراتكم وحل المشكلات التقنية.</p>
+                    <div class="support-channels">
+                        <div class="channel-item"><i class="fas fa-phone-alt"></i> <span>الهاتف: 249900000000+</span></div>
+                        <div class="channel-item"><i class="fas fa-envelope"></i> <span>البريد: support@solarcompany.com</span></div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <div id="product-details-modal" class="product-modal">
+        <div class="modal-body">
+            <span id="close-modal" class="close-modal-btn">&times;</span>
+            <h2 id="modal-product-name">اسم المنتج</h2>
+            <p id="modal-product-desc">وصف تفصيلي للمنتج هنا...</p>
+            <h3>المميزات الجوهرية:</h3>
+            <ul id="modal-product-features"></ul>
+            <a id="modal-whatsapp-order-btn" href="#" target="_blank" class="whatsapp-order-btn">
+                <i class="fab fa-whatsapp"></i> اطلب هذا المنتج عبر واتساب
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
